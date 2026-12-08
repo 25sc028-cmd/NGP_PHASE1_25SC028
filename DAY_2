@@ -51,7 +51,7 @@ public class Main
 		}
 	}
 }
-6.
+6.FINDING THE GREATEST OF TWO NUMBERS
 import java.util.*;
 public class Main
 {
@@ -65,6 +65,31 @@ public class Main
 		else{
 		    System.out.printf("%d is greater",b);
 		}
+	}
+}
+7.CHECK WHETHER THE NUMBER IS NEGATIVE OR POSITIVE
+        Scanner obj = new Scanner(System.in);
+        System.out.println("Enter number:");
+        int a = obj.nextInt();
+        if(a>0)
+            System.out.print("Positive");
+        else if (a<0)
+            System.out.println("Negative");
+        else
+            System.out.print("Zero");
+
+8.CHECK WHETHER THE NUMBER IS DIVISIBLE BY 3 OR NOT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc= new Scanner(System.in);
+	    int a=sc.nextInt();
+	    if(a/3==0)
+	    System.out.println("DIVISIBLE BY 3");
+	    else{
+	        System.out.printf("NOT DIVISIBLE BY 3 AND REMAINDER IS "+a%3);
+	    }
 	}
 }
 
