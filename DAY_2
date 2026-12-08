@@ -17,3 +17,13 @@ public static void main (String[] args) {
     System.out.println(a%10);
 }    
 }
+
+3.PRINTING FLOAT VALUE
+import java.util.*;
+class Main{
+public static void main (String[] args) {
+    Scanner obj=new Scanner(System.in);
+    float a=obj.nextFloat();
+    System.out.printf("%.2f",a);
+}    
+}
