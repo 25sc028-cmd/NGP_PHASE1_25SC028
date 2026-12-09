@@ -132,5 +132,28 @@ ABOVE 300 UNIT= RS 25/UNIT
 EXAMPLE : UNIT = 250 = 100+100+50
                    (100*10)+(100*15)+(50*20)
 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("enter electricity unit :");
+        int u = sc.nextInt();
+        if(u<=100){
+            System.out.println(u*10);
+        }
+        if(u<=200) {
+           System.out.println(1000+(u-100)*15);
+       }
+        if(u<=300){
+            System.out.println(2500+(u-200)*20);
+        }
+        if(u>300){
+            System.out.println(4500+(a-300)*25);
+        }
+    }
+   
+} 
+
+
 
 
