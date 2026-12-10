@@ -504,4 +504,27 @@ public class Main
 	    }
 	}
 }
+20.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc= new Scanner(System.in);
+	    int n= sc.nextInt();
+	    int row,col,ct;
+	    for(row=0;row<n;row++,System.out.println())
+	    {
+	        if(row%2==0)
+	        ct=1;
+	        else
+	        ct=2;
+	        for(col = 0;col<=row;col++)
+	        {
+	        System.out.print(ct);
+	        ct=ct+2;
+	        }
+	    }
+    
+	}
+}
 
