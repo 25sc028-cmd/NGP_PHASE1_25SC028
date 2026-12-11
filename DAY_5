@@ -1,5 +1,10 @@
 
-1.
+1.PRINT
+*****
+*   *
+*   *
+*   *
+*****
 import java.util.*;
 public class Main
 {
@@ -21,7 +26,12 @@ public class Main
 	    }
 	}
 }
-2.
+2.PRINT
+*   *
+ * *
+  *
+ * *
+*   *
 import java.util.*;
 public class Main
 {
@@ -43,7 +53,12 @@ public class Main
 	    }
 	}
 }
-3.
+3.PRINT
+01111
+00101
+11011
+11101
+11110
 import java.util.*;
 public class Main
 {
@@ -174,7 +189,8 @@ public class Main
 	    System.out.printf("After swapping  a=%d,b=%d",a,b);
 	}
 }
-8.import java.util.*;
+8.PRINTING ARRAY ELEMENTS
+import java.util.*;
 public class Main
 {
 	public static void main(String[] args) {
