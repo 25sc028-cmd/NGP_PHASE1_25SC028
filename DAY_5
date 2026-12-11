@@ -140,4 +140,38 @@ public class Main
 	}
 }
 
+6.COUNTING ODD AND EVEN ELEMENTS IN THE GIVEN ARRAY
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        int oddcount=0,evencount=0;
+        for(int i=0;i<n;i++){
+            arr[i]=sc.nextInt();
+            if(arr[i]%2==0){
+                evencount++;
+            }
+            else
+            oddcount++;
+        }
+        System.out.println("Even element:"+evencount);
+        System.out.println("Odd element:"+oddcount);
+    }
+}
+7.SWAPPING NUMBERS USING XOR 
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc= new Scanner(System.in);
+	    int a = sc.nextInt();
+	    int b = sc.nextInt();
+	    a=a^b;
+	    b=a^b;
+	    a=a^b;
+	    System.out.printf("After swapping  a=%d,b=%d",a,b);
+	}
+}
 
