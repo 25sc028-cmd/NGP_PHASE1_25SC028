@@ -20,3 +20,17 @@ class Main{
         System.out.print(c);
 }
 }
+3.CALCULATING NUMBER OF WORDS IN THE GIVEN STRING
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine().trim(); 
+        int W=0;
+        for(char ch:s.toCharArray()){
+            if(ch==' ')
+            W++;
+        }
+        System.out.print("Number of words in the given sentence"+" "+ (W+1));
+}
+}
