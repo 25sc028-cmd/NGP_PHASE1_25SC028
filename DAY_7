@@ -95,3 +95,37 @@ class Main{
             System.out.print(rev);   
 }
 }
+8.PRINTING UNIQUE ELEMENTS
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        String rev=" ";
+        int arr[]= new int[256];
+        for(char ch:s.toCharArray()){
+            arr[ch]++;
+        }
+        for(int i=0;i<256;i++){
+          if(arr[i]==1)  
+          System.out.print((char)(i));
+        }
+}
+}
+9.PRINTING DUPLICATE ELEMENTS
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        String rev=" ";
+        int arr[]= new int[256];
+        for(char ch:s.toCharArray()){
+            arr[ch]++;
+        }
+        for(int i=0;i<256;i++){
+          if(arr[i]>1)  
+          System.out.print((char)(i));
+        }
+}
+}
