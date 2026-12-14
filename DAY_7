@@ -146,7 +146,7 @@ class Main{
         }
 }
 }
-11.
+11.CHECK WHEATHER THE STRING IS PALINDROM OR NOT
 import java.util.*;
 class Main{
     public static void main(String args[]){
