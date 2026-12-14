@@ -34,3 +34,51 @@ class Main{
         System.out.print("Number of words in the given sentence"+" "+ (W+1));
 }
 }
+4.COUNTING THE VOWELS
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine().toUpperCase(); 
+        int c=0;
+        for(char ch:s.toCharArray()){
+            if(ch=='A'|| ch=='E'||ch=='I'||ch=='O'||ch=='U')
+            c++;
+        }
+        System.out.print("Number of vowels in the given words"+" "+ c);
+}
+}
+5.PRINTING UPPERCASE 
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        System.out.print("upper case of the given word :");
+        for(char ch:s.toCharArray()){
+           ch=(char)(ch+32);
+       System.out.print(ch);
+        }
+}
+}
+6.TOGGLE INPUT
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        for(char ch:s.toCharArray()){
+            if(ch>='A' && ch<='Z' ){
+              ch=(char)(ch+32);
+              System.out.print(ch);
+            }  
+            else if(ch>='a' && ch<='z'){
+              ch=(char)(ch-32);
+              System.out.print(ch);
+            }  
+            else{
+              System.out.print(ch);
+            }  
+        }
+}
+}
