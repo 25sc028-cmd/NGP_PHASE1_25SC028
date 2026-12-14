@@ -129,3 +129,39 @@ class Main{
         }
 }
 }
+10.PRINTING A SPECIFIC CHARACTER NUMBER OF TIMES OCCUR
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        int arr[]= new int[256];
+        for(char ch:s.toCharArray()){
+            arr[ch]++;
+        }
+        for(int i=0;i<256;i++){
+          if(arr[i]>0) {
+              System.out.println((char)(i)+": "+ arr[i]);
+          }      
+        }
+}
+}
+11.
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        int arr[]= new int[256];
+        String rev="";
+        for(char ch:s.toCharArray()){
+          rev=ch+rev;
+        }
+        if(s.equals(rev)){
+            System.out.println("palindrom");
+        }
+        else{
+            System.out.print("not palindrom");
+        }    
+}
+}
