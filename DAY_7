@@ -165,3 +165,51 @@ class Main{
         }    
 }
 }
+12.REVERSING EACH WORDS IN THE STRING
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc= new Scanner(System.in);
+	    String s=sc.nextLine();
+	    String res =" ";
+	    String b[]=s.split(" ");
+	    for(String w:b){
+	        String rev=" ";
+	        for(char ch:w.toCharArray()){
+	            rev=ch+rev;
+	        }
+	        System.out.print(rev);
+	    }
+	}
+}
+13.CHANGING STRING BY USING STRINGBUILDER
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc= new Scanner(System.in);
+	    String s1=sc.nextLine();
+	    String s2=sc.nextLine();
+	    StringBuilder sb=new StringBuilder(s1);
+	    sb.append(s2);
+	    System.out.print(sb);
+	    
+	}
+}
+14.DELETING STRING VALUE 
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc= new Scanner(System.in);
+	    String s1=sc.nextLine();
+	    int s=sc.nextInt();
+	    int e=sc.nextInt();
+	    StringBuilder sb=new StringBuilder(s1);
+	    sb.delete(s,e);
+	    System.out.print(sb);
+	}
+}
+
+
