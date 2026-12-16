@@ -86,6 +86,28 @@ public class Main{
         obj1.display();
     }
 }
+5.
+import java.util.*;
+public class Main{
+    void ps(){
+        Scanner obj = new Scanner(System.in);
+        int n=obj.nextInt();
+        int x=0;
+        for(int i=0;i<n/2;i++){
+            if(i*i==n){
+                x=1;
+                System.out.print("Perfect Square");
+                break;
+            }
+        }
+        if(x==0)
+        System.out.print("Not a Perefect Square");
+    }
+    public static void main (String[] args) {
+        Main obj1 = new Main();
+        obj1.ps();
+    }
+}
 
 
 
