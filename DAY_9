@@ -1,1 +1,43 @@
 
+1.
+import java.util.*;
+class Main {
+        int rollno;
+        String name;
+        Main(int r,String n){
+            this.rollno=r;
+            this.name=n;
+            System.out.println("Roll no:"+rollno+" "+"Name :"+name);
+        }
+        public static void main(String args[]){
+            Scanner sc=new Scanner(System.in);
+            int r=sc.nextInt();
+            String n=sc.nextLine();
+            Main obj=new Main(r,n);
+        }
+}
+2.
+import java.util.*;
+public class Main{
+    int rollno;
+    String name;
+    Main(int r, String n){
+        this.rollno = r;
+        this.name = n;
+    }
+    Main(Main obj1){
+        obj1.rollno = 03;
+        obj1.name = "Angel";
+    }
+    void display(){
+        System.out.println(rollno+" "+name);
+    }
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int r = obj.nextInt();
+        String n = obj.nextLine();
+        Main obj1 = new Main(r,n);
+        Main obj2 = new Main(obj1);
+        obj1.display();
+    }
+}
