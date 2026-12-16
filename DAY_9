@@ -41,3 +41,27 @@ public class Main{
         obj1.display();
     }
 }
+3.CALCULATE THE AREA OF A RECTANGLE USING CONSTRUCTOR :
+import java.util.*;
+public class Main{
+    float length;
+    float breadth;
+    Main(float l,float b){
+        this.length = l;
+        this.breadth = b;
+    }
+    void display(){
+        System.out.println("Area : "+(length*breadth));
+    }
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        float l = obj.nextFloat();
+        float b = obj.nextFloat();
+        Main obj1 = new Main(l,b);
+        obj1.display();
+    }
+}
+
+
+
+
