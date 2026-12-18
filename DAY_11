@@ -19,6 +19,8 @@ class Main
 		m.add(a,b,c);
 	}
 }
+
+
 2.DIFFERENT TYPES OF PARAMETER
 import java.util.*;
 class Main
@@ -41,6 +43,7 @@ class Main
 		m.display(c,d);
 	}
 }
+
 3.DIFFERENT ORDER OF PARAMETER
 import java.util.*;
 class Main
@@ -61,6 +64,7 @@ class Main
 		m.display(b,a);
 	}
 }
+
 4.PRINTING STUDENT MARKS
 import java.util.*;
 class Student{
@@ -137,7 +141,9 @@ switch(n)
 display(total);
     }
 }
-5..METHOD OVER RIDING
+
+
+5.METHOD OVER RIDING
 class payment{
     void pay(){
         System.out.println("Payment should be processed by bank");
@@ -160,5 +166,27 @@ class Main{
      payment n=new Creditcard();
      n.pay();
   }     
+}
+6.ABSTRACT CONCEPT
+abstract class Vehicle{
+    abstract void start();
+}
+class Car extends Vehicle{
+    void start(){
+        System.out.println("car starts by using key");
+    }
+}
+class Bike extends Vehicle{
+    void start(){
+        System.out.println("Bike starts by using self start");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Car obj1=new Car();
+        obj1.start();
+        Bike obj2=new Bike();
+        obj2.start();
+    }
 }
 
