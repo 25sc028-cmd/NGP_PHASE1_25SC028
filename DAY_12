@@ -303,5 +303,148 @@ class Shopping {
     }
 }
 
+1. push() 
+Adds an element to the top of the stack. 
+Stack<Integer> st = new Stack<>(); 
+st.push(10); 
+st.push(20); 
+st.push(30); 
+Output 
+[10, 20, 30] 
+2. pop() 
+Removes and returns the top element. 
+st.pop(); 
+Output 
+30 
+Stack becomes 
+[10, 20] 
+3. peek() 
+Returns the top element without removing it. 
+st.peek(); 
+Output 
+20 
+4. empty() 
+Checks whether the stack is empty. 
+st.empty(); 
+Output 
+false 
+5. search() 
+Returns the position of an element from the top (1-based). 
+st.search(10); 
+Output 
+2 
+6. add() 
+Adds an element to the end (inherited from Vector). 
+st.add(40); 
+Output 
+[10, 20, 40] 
+7. get() 
+Returns the element at the specified index. 
+st.get(1); 
+Output 
+20 
+8. set() 
+Updates an element. 
+st.set(1, 100); 
+Output 
+[10, 100, 40] 
+9. contains() 
+Checks whether an element exists. 
+st.contains(100); 
+Output 
+true 
+10. remove(int index) 
+Removes an element using its index. 
+st.remove(1); 
+Output 
+[10, 40] 
+11. remove(Object o) 
+Removes the specified element. 
+st.remove(Integer.valueOf(40)); 
+Output 
+[10] 
+12. clear() 
+Removes all elements. 
+st.clear(); 
+Output 
+[] 
+13. size() 
+Returns the number of elements. 
+st.size(); 
+Output 
+3 
+14. isEmpty() 
+Checks whether the stack is empty. 
+st.isEmpty(); 
+Output 
+true 
+15. firstElement() 
+Returns the bottom (first) element
+
+
+9.STACK
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        Stack<Integer> st = new Stack<>();
+
+        System.out.println("Enter number of elements:");
+        int n = sc.nextInt();
+
+        System.out.println("Enter elements:");
+        for (int i = 0; i < n; i++) {
+            st.push(sc.nextInt());
+        }
+
+        System.out.println("Stack: " + st);
+
+        System.out.println("Enter element to push:");
+        st.push(sc.nextInt());
+        System.out.println("After push: " + st);
+        System.out.println("Pop: " + st.pop());
+        System.out.println("After pop: " + st);
+        System.out.println("Peek: " + st.peek());
+        System.out.println("Empty: " + st.empty());
+        System.out.println("Enter element to search:");
+        System.out.println("Search: " + st.search(sc.nextInt()));
+        System.out.println("Enter element to add:");
+        st.add(sc.nextInt());
+        System.out.println("After add: " + st);
+        System.out.println("Enter index to get:");
+        System.out.println("Get: " + st.get(sc.nextInt()));
+        System.out.println("Enter index and new value:");
+        int index = sc.nextInt();
+        int value = sc.nextInt();
+        st.set(index, value);
+        System.out.println("After set: " + st);
+        System.out.println("Enter element to check:");
+        System.out.println("Contains: " + st.contains(sc.nextInt()));
+        System.out.println("Enter index to remove:");
+        st.remove(sc.nextInt());
+        System.out.println("After remove: " + st);
+        System.out.println("Enter element to remove:");
+        st.remove(Integer.valueOf(sc.nextInt()));
+        System.out.println("After remove object: " + st);
+        st.clear();
+        System.out.println("After clear: " + st);
+        System.out.println("Size: " + st.size());
+        System.out.println("IsEmpty: " + st.isEmpty());
+        System.out.println("Enter 3 elements:");
+        for (int i = 0; i < 3; i++) {
+            st.push(sc.nextInt());
+        }
+        System.out.println("First Element: " + st.firstElement());
+        System.out.println("Last Element: " + st.lastElement());
+        System.out.println("String: " + st.toString());
+        System.out.println("Iterator:");
+        Iterator<Integer> it = st.iterator();
+        while (it.hasNext()) {
+            System.out.println(it.next());
+        }
+        sc.close();
+    }
+}
 
 
