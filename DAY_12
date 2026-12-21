@@ -25,3 +25,18 @@ class Main{
         System.out.println(m);
     }
 }
+3.ARRAYLIST(USING get METHOD AND INSERTING A ELEMENT)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        ArrayList m=new ArrayList ();
+        Scanner sc=new Scanner(System.in);
+        int n,i;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        m.add(sc.nextInt());
+        m.add(1,50);
+        System.out.println(m);
+        System.out.println(m.get(3));
+    }
+}
