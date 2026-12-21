@@ -11,4 +11,17 @@ class Main{
         System.out.println(m);
     }
 }
-2.
+2.ARRAYLIST ( GETTING INTEGER VALUES FROM USER)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        ArrayList<Integer> m=new ArrayList <Integer>();
+        Scanner sc=new Scanner(System.in);
+        int n,i;
+        n=sc.nextInt();
+        for(i=0;i<n;i++){
+            m.add(sc.nextInt());
+        }
+        System.out.println(m);
+    }
+}
