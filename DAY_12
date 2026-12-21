@@ -1,0 +1,13 @@
+1.ARRAYLIST
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        ArrayList m=new ArrayList();
+        m.add(19);
+        m.add(34);
+        m.add(5.7);
+        m.add('a');
+        m.add("hello");
+        System.out.println(m);
+    }
+}
