@@ -58,3 +58,33 @@ class Main{
         System.out.println(m);
     }
 }
+5.ARRAY BUILTIN FUNCTIONS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.add(1,50);
+        System.out.println(obj);
+        System.out.println(obj.get(3));
+        obj.set(1,30);
+        System.out.println(obj);
+        obj.remove(4);
+        System.out.println(obj);
+        obj.remove(Integer.valueOf(2));
+        System.out.println(obj);
+        System.out.println(obj.size());
+        System.out.println(obj.contains(2));
+        //obj.clear();
+        System.out.println(obj);
+        System.out.println(obj.isEmpty());
+        System.out.println(obj.indexOf(1));
+        System.out.println(obj.lastIndexOf(1));
+        
+    }    
+}
