@@ -602,3 +602,68 @@ q.add(10);
 q.add(20);
 q.add(30);
 q.clear();
+
+7.QUEUE
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        Queue<Integer> q = new LinkedList<>();
+
+        System.out.println("Enter number of elements:");
+        int n = sc.nextInt();
+
+        System.out.println("Enter elements:");
+        for (int i = 0; i < n; i++) {
+            q.add(sc.nextInt());
+        }
+
+        System.out.println("Queue: " + q);
+
+        // 1. add()
+        System.out.println("Enter element to add:");
+        int x = sc.nextInt();
+        q.add(x);
+        System.out.println("After add: " + q);
+
+        // 2. offer()
+        System.out.println("Enter element to offer:");
+        x = sc.nextInt();
+        System.out.println("Offer: " + q.offer(x));
+        System.out.println("After offer: " + q);
+
+        // 3. remove()
+        System.out.println("Removed: " + q.remove());
+        System.out.println("After remove: " + q);
+
+        // 4. poll()
+        System.out.println("Poll: " + q.poll());
+        System.out.println("After poll: " + q);
+
+        // 5. element()
+        if (!q.isEmpty()) {
+            System.out.println("Element: " + q.element());
+        }
+
+        // 6. peek()
+        System.out.println("Peek: " + q.peek());
+
+        // 7. size()
+        System.out.println("Size: " + q.size());
+
+        // 8. isEmpty()
+        System.out.println("Is Empty: " + q.isEmpty());
+
+        // 9. contains()
+        System.out.println("Enter element to search:");
+        x = sc.nextInt();
+        System.out.println("Contains: " + q.contains(x));
+
+        // 10. clear()
+        q.clear();
+        System.out.println("After clear: " + q);
+
+        sc.close();
+    }
+}
+
