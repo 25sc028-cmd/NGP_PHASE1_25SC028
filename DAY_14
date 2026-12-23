@@ -115,4 +115,22 @@ class Main {
         System.out.println(power(a, b));
     }
 }
+8.
+import java.util.*;
+class Main {
+    static int s(int n) {
+        int c=0;
+        while(n!=0){
+            n=n/10;
+            c++;
+        }
+        return c;
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int ans=s(n);
+        System.out.println(ans);
+    }
+}
 
