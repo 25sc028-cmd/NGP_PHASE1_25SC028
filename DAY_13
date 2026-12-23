@@ -762,3 +762,62 @@ class Main {
         System.out.println("clear(): " + dq);
     }
 }
+9.PIRO
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        PriorityQueue<Integer> pq = new PriorityQueue<>();
+
+        // 1. add()
+        pq.add(30);
+        pq.add(10);
+        pq.add(20);
+        System.out.println("add(): " + pq);
+
+        // 2. offer()
+        pq.offer(5);
+        System.out.println("offer(): " + pq);
+
+        // 3. peek()
+        System.out.println("peek(): " + pq.peek());
+
+        // 4. element()
+        System.out.println("element(): " + pq.element());
+
+        // 5. poll()
+        System.out.println("poll(): " + pq.poll());
+        System.out.println("After poll(): " + pq);
+
+        // 6. remove()
+        System.out.println("remove(): " + pq.remove());
+        System.out.println("After remove(): " + pq);
+
+        // 7. contains()
+        System.out.println("contains(): " + pq.contains(20));
+
+        // 8. size()
+        System.out.println("size(): " + pq.size());
+
+        // 9. isEmpty()
+        System.out.println("isEmpty(): " + pq.isEmpty());
+
+        // 10. toArray()
+        System.out.println("toArray(): " + Arrays.toString(pq.toArray()));
+
+        // 11. addAll()
+        pq.addAll(Arrays.asList(40, 50, 60));
+        System.out.println("addAll(): " + pq);
+
+        // 12. remove(Object)
+        pq.remove(Integer.valueOf(40));
+        System.out.println("remove(Object): " + pq);
+
+        // 13. clear()
+        pq.clear();
+        System.out.println("clear(): " + pq);
+
+        // 14. comparator()
+        System.out.println("comparator(): " + pq.comparator());
+    }
+}
