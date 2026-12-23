@@ -666,4 +666,99 @@ class Main {
         sc.close();
     }
 }
+8.ARRAY DEQUEUE-BUILTIN FUNCTION
+import java.util.*;
 
+class Main {
+    public static void main(String[] args) {
+        ArrayDeque<Integer> dq = new ArrayDeque<>();
+
+        // 1. add()
+        dq.add(10);
+        dq.add(20);
+        dq.add(30);
+        System.out.println("add(): " + dq);
+
+        // 2. addFirst()
+        dq.addFirst(5);
+        System.out.println("addFirst(): " + dq);
+
+        // 3. addLast()
+        dq.addLast(40);
+        System.out.println("addLast(): " + dq);
+
+        // 4. offer()
+        dq.offer(50);
+        System.out.println("offer(): " + dq);
+
+        // 5. offerFirst()
+        dq.offerFirst(1);
+        System.out.println("offerFirst(): " + dq);
+
+        // 6. offerLast()
+        dq.offerLast(60);
+        System.out.println("offerLast(): " + dq);
+
+        // 7. remove()
+        System.out.println("remove(): " + dq.remove());
+
+        // 8. removeFirst()
+        System.out.println("removeFirst(): " + dq.removeFirst());
+
+        // 9. removeLast()
+        System.out.println("removeLast(): " + dq.removeLast());
+
+        // 10. poll()
+        System.out.println("poll(): " + dq.poll());
+
+        // 11. pollFirst()
+        System.out.println("pollFirst(): " + dq.pollFirst());
+
+        // 12. pollLast()
+        System.out.println("pollLast(): " + dq.pollLast());
+
+        // 13. peek()
+        System.out.println("peek(): " + dq.peek());
+
+        // 14. peekFirst()
+        System.out.println("peekFirst(): " + dq.peekFirst());
+
+        // 15. peekLast()
+        System.out.println("peekLast(): " + dq.peekLast());
+
+        // 16. getFirst()
+        System.out.println("getFirst(): " + dq.getFirst());
+
+        // 17. getLast()
+        System.out.println("getLast(): " + dq.getLast());
+
+        // 18. contains()
+        System.out.println("contains(): " + dq.contains(30));
+
+        // 19. size()
+        System.out.println("size(): " + dq.size());
+
+        // 20. isEmpty()
+        System.out.println("isEmpty(): " + dq.isEmpty());
+
+        // 21. removeFirstOccurrence()
+        dq.removeFirstOccurrence(30);
+        System.out.println("removeFirstOccurrence(): " + dq);
+
+        // 22. removeLastOccurrence()
+        dq.add(20);
+        dq.removeLastOccurrence(20);
+        System.out.println("removeLastOccurrence(): " + dq);
+
+        // 23. push()
+        dq.push(100);
+        System.out.println("push(): " + dq);
+
+        // 24. pop()
+        System.out.println("pop(): " + dq.pop());
+
+        // 25. clear()
+        dq.clear();
+        System.out.println("clear(): " + dq);
+    }
+}
