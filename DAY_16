@@ -405,6 +405,59 @@ class Main
         m.display();
     }
 }
+9.Sample Input 
+3
+10 20 30
+
+import java.util.*;
+
+class Node {
+    int data;
+    Node next;
+
+    Node(int d) {
+        data = d;
+        next = null;
+    }
+}
+
+class Main {
+    Node head;
+
+    void insert(int d) {
+        Node n = new Node(d);
+
+        if (head == null) {
+            head = n;
+        } else {
+            n.next = head;
+            head = n;
+        }
+    }
+
+    void display() {
+        Node temp = head;
+
+        while (temp != null) {
+            System.out.print(temp.data + " ");
+            temp = temp.next;
+        }
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+
+        Main m = new Main();
+
+        for (int i = 0; i < n; i++) {
+            int d = sc.nextInt();
+            m.insert(d);
+        }
+        m.display();
+    }
+}
 
 
 
