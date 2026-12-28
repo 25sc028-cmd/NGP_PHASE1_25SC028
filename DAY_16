@@ -458,6 +458,64 @@ class Main {
         m.display();
     }
 }
+10.DOUBLY LINKED LIST-OCCURENCE OF A SPECIFIC NUMBER
+import java.util.*;
+
+class Node {
+    int data;
+    Node next;
+
+    Node(int d) {
+        data = d;
+        next = null;
+    }
+}
+
+class Main {
+    Node head;
+
+    void insert(int d) {
+        Node n = new Node(d);
+
+        if (head == null) {
+            head = n;
+        } else {
+            n.next = head;
+            head = n;
+        }
+    }
+
+    void occurrence(int key) {
+        int count = 0;
+        Node temp = head;
+
+        while (temp != null) {
+            if (temp.data == key) {
+                count++;
+            }
+            temp = temp.next;
+        }
+
+        System.out.println(count);
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+        Main m = new Main();
+
+        for (int i = 0; i < n; i++) {
+            int d = sc.nextInt();
+            m.insert(d);
+        }
+
+        int key = sc.nextInt();
+
+        m.occurrence(key);
+    }
+}
+
 
 
 
