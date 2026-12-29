@@ -278,7 +278,7 @@ public class Main {
         m.display();
     }
 }
-5.INSERTION AT FRONT IN DOUBLY LINKEDLIST
+5.INSERTION AT FRONT,MID,END  IN DOUBLY LINKEDLIST
 import java.util.*;
 class Node{
     int data;
