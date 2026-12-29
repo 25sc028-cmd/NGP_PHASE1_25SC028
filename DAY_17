@@ -218,6 +218,66 @@ Scanner obj=new Scanner(System.in);
    m.display();
 }
 }
+4.SINGLY LINKEDLIST INSERT AT END
+import java.util.*;
+
+class Node {
+    int data;
+    Node next;
+
+    Node(int d) {
+        this.data = d;
+        this.next = null;
+    }
+}
+
+public class Main {
+    Node head, tail;
+
+    // Insert at end
+    void insert(int d) {
+        Node n = new Node(d);
+
+        if (head == null) {
+            head = n;
+            tail = n;
+        } 
+        else {
+            tail.next = n;
+            tail = n;
+        }
+    }
+
+    // Display
+    void display() {
+        if (head == null) {
+            System.out.println("Linked list is empty");
+            return;
+        }
+
+        Node temp = head;
+
+        while (temp != null) {
+            System.out.print(temp.data + " ");
+            temp = temp.next;
+        }
+    }
+
+    public static void main(String[] args) {
+        Scanner obj = new Scanner(System.in);
+
+        Main m = new Main();
+
+        int d = obj.nextInt();
+
+        while (d != -1) {
+            m.insert(d);
+            d = obj.nextInt();
+        }
+
+        m.display();
+    }
+}
 
 
 
